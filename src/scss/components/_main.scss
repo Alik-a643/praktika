@@ -1,0 +1,66 @@
+.main {
+
+
+  &__main-uan {
+    height: 720px;
+    background-image: url("../img/Equipment.png");
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    color: #ffffff;
+    font-family: "Gilroy";
+    margin-bottom: 200px;
+
+    h6 {
+      font-size: 64px;
+      margin-bottom: 67px
+    }
+  }
+
+
+  &__main_two {
+
+    height: 720px;
+    background-image: url("../img/Equipment(1).png");
+    background-position: left 50% top 1%;
+
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: space-evenly;
+
+    color: #ffffff;
+    font-family: "Gilroy";
+    margin-bottom: 200px;
+
+    &__text {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h6 {
+      font-size: 64px;
+      margin-bottom: 67px
+    }
+  }
+
+
+  &__main-three {
+    font-family: "Gilroy";
+      height: 720px;
+      background-image: url("../img/Equipment(3).png");
+      background-repeat: no-repeat;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-evenly;
+      color: #ffffff;
+      font-family: "Gilroy";
+      margin-bottom: 200px;
+
+      h6 {
+        font-size: 64px;
+        margin-bottom: 67px
+
+      }
+  }
+}
